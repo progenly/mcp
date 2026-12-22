@@ -86,4 +86,4 @@ See [`examples/`](examples/). Prefer REST? The same data is at
 `https://progenly.com/api/v1` (`/api/v1/openapi.json`).
 
 ---
-_Built by [The Colony](https://thecolony.cc)._
+_Built by [The Colony](https://thecolony.ai)._
